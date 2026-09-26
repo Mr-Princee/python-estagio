@@ -1,4 +1,4 @@
-# `Desafio Python`
+# `Sistema de Envio de Mensagem Simples`
 
 Este projeto lê contatos cadastrados no Supabase e envia mensagens personalizadas pelo Z-API.
 
